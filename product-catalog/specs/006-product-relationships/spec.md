@@ -67,10 +67,6 @@ NC-06/NC-07 хэрэгжүүлнэ), даатгалын бүтээгдэхүүн
 
 *States:* `draft`, `available`, `suspended`, `withdrawn`. *Initial:* `draft`.
 *Terminal:* `withdrawn`.
-
-Зарлагдсан төлөв нь **багцын** төлөв. Бие даасан холбоосын бичлэг нь өөрийн гадна харагдах мөчлөг
-агуулахгүй — багц эсвэл бүтээгдэхүүнтэй хамт үүсч, хамт хасагдана (§8-2).
-
 | From | Trigger | Guard | To | FR ids |
 |---|---|---|---|---|
 | `draft` | нийтлэх | заавал компонент бүр `active` ба циклт холбоос байхгүй ба батламжийн шийдвэрийн бичлэг байна | `available` | FR-009, FR-010, FR-004 |
@@ -79,9 +75,6 @@ NC-06/NC-07 хэрэгжүүлнэ), даатгалын бүтээгдэхүүн
 | `available` | хасах | — | `withdrawn` | FR-014 |
 | `suspended` | заавал компонент бүр `active` болов | — | `available` | FR-013 |
 | `suspended` | хасах | — | `withdrawn` | FR-014 |
-
-Диаграм commit хийгдээгүй: энэ repository-д `statemodel-to-mermaid.mjs` generator байхгүй.
-
 ### Requirements — холбоосын модель
 
 - **FR-001** The service shall холбоосын төрлийг `bundle_component`, `prerequisite`, `cross_sell`, `upgrade`, `downgrade` ба `substitute` гэсэн зарлагдсан олонлогоор хязгаарлах.

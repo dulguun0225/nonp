@@ -108,10 +108,6 @@ audit trail ба хөгжүүлэлтийн шатны бүртгэлийг эз
 | `suspended` | сэргээх | сэргээх шийдвэр тэмдэглэгдсэн | `active` | FR-024 |
 | `active` | хаах | sunset шийдвэр тэмдэглэгдсэн | `sunset` | FR-025 |
 | `suspended` | хаах | sunset шийдвэр тэмдэглэгдсэн | `sunset` | FR-026 |
-
-Диаграм commit хийгдээгүй: энэ repository-д `statemodel-to-mermaid.mjs` generator байхгүй бөгөөд
-гараар зурсан диаграм нь generator нэвтрэх үед regenerate-and-diff gate-д унана.
-
 ### Requirements — тодорхойлолт ба template
 
 - **FR-001** WHEN бэлтгэгч бүтээгдэхүүний template-ээс шинэ бичлэг үүсгэхэд, the service shall тухайн template хувилбарын зарласан атрибутын олонлогтойгоор бичлэгийг `draft` төлөвт үүсгэх.

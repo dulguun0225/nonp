@@ -78,9 +78,6 @@ override хийснийг, override нь base-ийн зөвшөөрөгдөх х
 | `active` | хасах | — | `withdrawn` | FR-013 |
 | `suspended` | сэргээх | base бүтээгдэхүүн `active` | `active` | FR-012 |
 | `suspended` | хасах | — | `withdrawn` | FR-013 |
-
-Диаграм commit хийгдээгүй: энэ repository-д `statemodel-to-mermaid.mjs` generator байхгүй.
-
 ### Requirements — tenant-ийн олонлог
 
 - **FR-001** The service shall tenant тус бүрд идэвхтэй бүтээгдэхүүний олонлогийг offering бичлэгээр хадгалах.

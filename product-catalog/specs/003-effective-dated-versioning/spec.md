@@ -76,9 +76,6 @@
 | `scheduled` | цуцлах | одоогийн огноо effective date-ээс өмнө | `cancelled` | FR-011 |
 | `effective` | дараагийн хувилбар хүчинтэй болов | — | `superseded` | FR-008 |
 | `effective` | бүтээгдэхүүн sunset болов | — | `retired` | FR-024 |
-
-Диаграм commit хийгдээгүй: энэ repository-д `statemodel-to-mermaid.mjs` generator байхгүй.
-
 ### Requirements — хувилбарын identity
 
 - **FR-001** WHEN бэлтгэгч бүтээгдэхүүний нөхцөлд өөрчлөлт үүсгэхэд, the service shall бүтээгдэхүүний дотор давхцахгүй identifier-тэй шинэ хувилбарыг `drafted` төлөвт үүсгэх.

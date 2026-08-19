@@ -77,9 +77,6 @@ tenant-ийн шалгуур бүхий хувилбартай дүрмийн о
 | `draft` | хаях | — | `withdrawn` | FR-008 |
 | `active` | шинэ дүрмийн олонлог нийтлэгдэв | — | `superseded` | FR-006 |
 | `active` | бүтээгдэхүүн sunset болов | — | `withdrawn` | FR-009 |
-
-Диаграм commit хийгдээгүй: энэ repository-д `statemodel-to-mermaid.mjs` generator байхгүй.
-
 ### Requirements — дүрмийн олонлог
 
 - **FR-001** The service shall бүтээгдэхүүн тус бүрд сегмент, KYC түвшин, нас, суваг ба tenant-ийн шалгуур агуулах хүртээмжийн дүрмийн олонлог хадгалах.

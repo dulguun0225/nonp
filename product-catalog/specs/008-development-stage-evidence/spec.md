@@ -64,10 +64,6 @@ DOC-0176), gate-ийн нотолгоог өөрөө үүсгэхгүй (лав�
 ### State model
 
 *States:* `pg0`, `pg1`, `pg2`, `pg3`, `pg4`, `pg5`. *Initial:* `pg0`. *Terminal:* `pg5`.
-
-Зарлагдсан төлөв нь **gate-ийн бүртгэлийн** төлөв — `raw/spec.md` §1.4-ийн A мөчлөг. TBD-149 ба
-TBD-192-ийн зургаан шат хоёул эдгээр gate дээр зураглагдана (FR-022, §8-1).
-
 | From | Trigger | Guard | To | FR ids |
 |---|---|---|---|---|
 | `pg0` | gate хаагдав | intake нотолгооны лавлагаа шийдэгдэнэ | `pg1` | FR-005, FR-003 |
@@ -77,9 +73,6 @@ TBD-192-ийн зургаан шат хоёул эдгээр gate дээр зу�
 | `pg3` | gate хаагдав | compliance clearance-ийн лавлагаа шийдэгдэнэ | `pg4` | FR-008, FR-003 |
 | `pg3` | exception олгогдов | exception-ийн identifier, дуусах огноо, compensating control ба түүний эзэн бүртгэгдсэн | `pg4` | FR-011, FR-012 |
 | `pg4` | gate хаагдав | release readiness нотолгоо ба Go/No-Go шийдвэрийн лавлагаа шийдэгдэнэ | `pg5` | FR-009, FR-003 |
-
-Диаграм commit хийгдээгүй: энэ repository-д `statemodel-to-mermaid.mjs` generator байхгүй.
-
 ### Requirements — gate-ийн бүртгэл
 
 - **FR-001** The service shall бүтээгдэхүүний бичлэг бүрд gate-ийн бүртгэл хадгалах.
